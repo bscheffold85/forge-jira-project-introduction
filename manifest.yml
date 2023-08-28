@@ -2,13 +2,8 @@ modules:
   jira:globalPage:
     - key: projectintro-hello-world-global-page
       resource: main
-      resolver:
-        function: resolver
       render: native
       title: ProjectIntro
-  function:
-    - key: resolver
-      handler: index.handler
 resources:
   - key: main
     path: src/frontend/index.jsx
