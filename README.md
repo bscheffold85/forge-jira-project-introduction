@@ -2,21 +2,44 @@
 
 [![Atlassian license](https://img.shields.io/badge/license-Apache%202.0-blue.svg?style=flat-square)](LICENSE) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](CONTRIBUTING.md)
 
-This is a Forge app that demonstrates the use of `Inline` and `Stack` UI Kit 2 layout components. 
+This is a Forge app that demonstrates the use of `Inline` and `Stack` UI Kit 2 layout components. It is an app to introduce to any users that may come across your project - a quick TLDR of what the project is about and the key milestones.
+
+![](screenshot-project-intro.png)
 
 ## Requirements
 
 See [Set up Forge](https://developer.atlassian.com/platform/forge/getting-started/) for instructions to get set up.
 
-## Quick Start
+## Quick start
 
 Once you have logged into the CLI (`forge login`), follow the steps below to install the app onto your site:
 
-1. Clone this repository
-2. Run `forge register` to register a new copy of this app to your developer account
-3. Run `npm install` to install your dependencies
-4. Run `forge deploy` to deploy the app into the default environment
-5. Run `forge install` and follow the prompts to install the app
+1. Clone this repository:
+    
+    `git clone git@bitbucket.org:atlassian/forge-jira-project-introduction.git`
+1. Change to the app directory:
+
+    `cd forge-jira-project-introduction`
+
+1. Register the app:
+   
+    `forge register`
+
+1. Build and deploy your app by running:
+
+    `forge deploy`
+
+1. Install your app in an Atlassian site by running:
+
+    `forge install`
+
+1. Develop your app by running `forge tunnel` to proxy invocations locally:
+
+    `forge tunnel`
+
+## Usage
+
+To customise this app, you need to modify the values in ![index.jsx](src/frontend/index.jsx).
 
 ## Documentation
 
