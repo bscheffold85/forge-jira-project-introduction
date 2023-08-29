@@ -12,6 +12,7 @@
     "eslint-plugin-react-hooks": "^4.2.0"
   },
   "dependencies": {
+    "@atlaskit/form": "^8.11.12",
     "@forge/bridge": "2.6.0",
     "@forge/react": "8.0.0",
     "@forge/resolver": "1.5.11",
