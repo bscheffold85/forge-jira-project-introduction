@@ -8,14 +8,7 @@ import ForgeReconciler, {
   Tag, 
   Form, 
   TextField, 
-  ButtonSet } from '@forge/react';
-
-  import {
-    Field,
-    FormFooter,
-    FormHeader,
-    HelperMessage,
-  } from '@atlaskit/form';
+} from '@forge/react';
 
 const Inline = "Inline";
 const Stack = "Stack";
@@ -29,38 +22,18 @@ const App = () => {
     editMode ? setEditMode(false) : setEditMode(true);
   }
 
+  const onFormSubmit = (data) => {
+    data ? console.log(data) : console.log('no data :(');
+    onEditHandler();
+  }
+
   return (
     <>
       { editMode ?  
         <>
-          <Form onSubmit={(data) => {console.log('form data', data);}}>
-          {({ formProps, submitting }) => (
-            <form {...formProps}>
-              <FormHeader title="Form header" />
-              <Field
-              aria-required={true}
-              name="project-objective"
-              label="What is your project objective?"
-              isRequired
-              >
-                <Fragment>
-                  <TextField autoComplete="off" name="" label=""/>
-                  <HelperMessage>Summarise in less than 20 words.</HelperMessage>
-                </Fragment>
-              </Field>
-              <FormFooter>
-                <ButtonSet
-                  type="submit"
-                  appearance="primary"
-                  
-                >
-                  Submit
-                </ButtonSet>
-              </FormFooter>
-            </form>
-          )}
+         <Form onSubmit={onFormSubmit}>
+          <TextField name="objective" label="Project Objective" />
         </Form>
-        <Button appearance='default' onClick={onEditHandler}>Done</Button>
         </> : 
         <>
         <Stack space="space.200" alignInline="start">
