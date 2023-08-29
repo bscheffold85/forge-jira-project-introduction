@@ -5,6 +5,10 @@
 This is a Forge app that demonstrates the use of `Inline` and `Stack` UI Kit 2 layout components. It is an app to introduce to any users that may come across your project - a quick TLDR of what the project is about and the key milestones.
 
 ![](screenshot-project-intro.png)
+*App in Project Page*
+
+![](Stack-Inline-Diagram.png)
+*Stack and Inline layout components*
 
 ## Requirements
 
