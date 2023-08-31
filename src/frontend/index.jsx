@@ -1,8 +1,5 @@
 import React from 'react';
-import ForgeReconciler, { Heading, Button, Text, DateLozenge, StatusLozenge, Tag } from '@forge/react';
-
-const Inline = "Inline";
-const Stack = "Stack";
+import ForgeReconciler, { Inline, Stack, Heading, Button, Text, DateLozenge, StatusLozenge, Tag } from '@forge/react';
 
 const App = () => {
 
