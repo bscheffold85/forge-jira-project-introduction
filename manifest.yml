@@ -7,3 +7,6 @@ modules:
 resources:
   - key: main
     path: src/frontend/index.jsx
+app:
+  runtime:
+    name: nodejs20.x
