@@ -12,7 +12,7 @@
     "eslint-plugin-react-hooks": "^4.2.0"
   },
   "dependencies": {
-    "@forge/react": "^11.2.2",
+    "@forge/react": "^11.2.6",
     "react": "^18.2.0"
   }
 }
